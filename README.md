@@ -8,7 +8,7 @@ Family: ps2
 
 Category: peripheral
 
-Repository: git@github.com:openecos-projects/ip-000009.git
+Repository: git@github.com:openecos-projects/apb4-ps2-keyboard-controller.git
 
 Upstream: https://github.com/oscc-ip/ps2
 

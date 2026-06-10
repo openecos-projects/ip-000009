@@ -34,7 +34,7 @@ catalog:
   path: data/ip/peripheral/ip-000009.yaml
 
 links:
-  catalog_repository: https://github.com/openecos-projects/ip-000009
+  catalog_repository: https://github.com/openecos-projects/apb4-ps2-keyboard-controller
   repository: https://github.com/oscc-ip/ps2
   homepage: https://github.com/oscc-ip/ps2
   documentation: https://github.com/oscc-ip/ps2/blob/main/doc/datasheet.md
